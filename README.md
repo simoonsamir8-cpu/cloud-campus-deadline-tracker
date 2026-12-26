@@ -1,4 +1,4 @@
-# Cloud Campus Ideas
+# Cloud Campus Deadline Tracker
 ## Problem
 Deadlines and exam dates are scattered across WhatsApp groups, the college portal and email. Students miss submissions, or hear about a date change too late
 
